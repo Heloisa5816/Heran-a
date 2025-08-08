@@ -1,0 +1,52 @@
+lasse Livro
+class Livro:
+    def __init__(self, titulo, autores, editora):
+        self.titulo = titulo
+        self.autores = autores
+        self.editora = editora
+
+    def display_details(self):
+        print(f"Título: {self.titulo}")
+        print(f"Autor(es): {self.autores}")
+        print(f"Editora: {self.editora}")
+        print("-" * 30)
+
+
+# Classe Revista
+class Revista:
+    def __init__(self, titulo, autores, editora):
+        self.titulo = titulo
+        self.autores = autores
+        self.editora = editora
+
+    def display_details(self):
+        print(f"Título: {self.titulo}")
+        print(f"Autor(es): {self.autores}")
+        print(f"Editora: {self.editora}")
+        print("-" * 30)
+
+
+# Classe Jornal
+class Jornal:
+    def __init__(self, titulo, autores, editora):
+        self.titulo = titulo
+        self.autores = autores
+        self.editora = editora
+
+    def display_details(self):
+        print(f"Título: {self.titulo}")
+        print(f"Autor(es): {self.autores}")
+        print(f"Editora: {self.editora}")
+        print("-" * 30)
+
+
+# ------------------- TESTE -------------------
+# Criando objetos de cada classe
+livro1 = Livro("O Senhor dos Anéis", "J.R.R. Tolkien", "HarperCollins")
+revista1 = Revista("Superinteressante", "Diversos", "Abril")
+jornal1 = Jornal("O Globo", "Redação O Globo", "Editora Globo")
+
+# Chamando o método para exibir os detalhes
+livro1.display_details()
+revista1.display_details()
+jornal1.display_details()
